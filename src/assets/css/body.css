@@ -1,0 +1,10 @@
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 400;
+  width: 1440px;
+}
+
+h1, h2, h3 
+strong{
+  font-weight: 600;
+}

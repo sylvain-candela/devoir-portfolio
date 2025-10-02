@@ -1,0 +1,35 @@
+.navbar-brand{
+    color: white;
+}
+
+.navbar-toggler{
+    color: white;
+    background-color: #212529;
+}
+
+.navbar-toggler-icon{
+    color: white;
+}
+.offcanvas{
+    background-color: #212529;
+    color: white;
+    font-size: 1.5em;
+}
+
+.nav-desktop {
+  display: block;
+}
+
+.nav-mobile {
+  display: none;
+}
+
+/* En mobile (max-width: 767px), on inverse */
+@media screen and (max-width: 767px) {
+  .nav-desktop {
+    display: none; /* cache le menu classique */
+  }
+  .nav-mobile {
+    display: block; /* affiche le burger */
+  }
+}

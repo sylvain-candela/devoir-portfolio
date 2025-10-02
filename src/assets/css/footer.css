@@ -1,0 +1,93 @@
+footer{
+    display: flex;
+   background-color: #212529;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: white;
+    justify-content: center;
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+
+tr th,td{
+    padding-left: 150px;
+    text-align: left;
+}
+table a{
+    text-decoration: none;
+    color: white;
+}
+table a:hover{
+    text-decoration: underline;
+    text-decoration-color: white;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+    font-weight: bold;
+}
+
+.favicon:hover{
+   background-color: #212529;
+}
+svg {
+    color:rgba(79, 80, 82, 0.725);
+}
+
+svg:hover {
+    color:white;
+}
+/* responsive*/
+
+@media screen and (max-width: 767px) {
+  footer nav table {
+    width: 100%;
+    display: block;
+    border-collapse: collapse;
+  }
+
+  footer nav thead {
+    display: none; /* Cache les en-têtes pour mobile */
+  }
+
+  footer nav tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  footer nav tbody tr {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+  }
+
+  footer nav tbody td {
+    font-size: 1em;
+    padding: 4px 10px;
+  }
+
+  .link-pages {
+    font-size: 1em;
+    display: inline-block;
+    margin-top: 5px;
+  }
+
+  .favicon {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 0;
+  }
+
+  .favicon svg {
+    width: 30px;
+    height: 25px;
+  }
+
+  footer {
+    padding: 20px 10px;
+    text-align: center;
+  }
+}
